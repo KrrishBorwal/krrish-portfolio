@@ -1,0 +1,11 @@
+/* Minimal intro loader */
+#kb-loader{position:fixed;inset:0;z-index:99999;background:#fafafa;color:#111;display:flex;align-items:center;justify-content:center;font-family:inherit;transition:transform .9s cubic-bezier(.76,0,.24,1)}
+#kb-loader.kb-done{transform:translateY(-100%)}
+#kb-loader .kb-name{overflow:hidden;font-weight:700;text-transform:uppercase;letter-spacing:-.03em;font-size:clamp(28px,5vw,64px);line-height:1.1}
+#kb-loader .kb-name span{display:block;transform:translateY(110%);opacity:0;animation:kbIn 1s cubic-bezier(.22,1,.36,1) .15s forwards}
+@keyframes kbIn{to{transform:translateY(0);opacity:1}}
+#kb-loader .kb-sub,#kb-loader .kb-count{position:absolute;bottom:clamp(20px,3.5vw,44px);font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-variant-numeric:tabular-nums}
+#kb-loader .kb-sub{left:clamp(20px,3.5vw,44px);opacity:.5}
+#kb-loader .kb-count{right:clamp(20px,3.5vw,44px);font-weight:600}
+#kb-loader .kb-track{position:absolute;left:0;right:0;bottom:0;height:2px;background:rgba(0,0,0,.08)}
+#kb-loader .kb-bar{height:100%;width:0;background:#111}

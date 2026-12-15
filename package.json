@@ -1,0 +1,15 @@
+{
+  "name": "krrish-borwal-portfolio-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio",
+  "type": "module",
+  "scripts": {
+    "dev": "serve . -l 8080",
+    "start": "serve . -l tcp://0.0.0.0:${PORT:-3000}"
+  },
+  "dependencies": {
+    "@fiddle-digital/string-tune": "^1.2.0",
+    "serve": "^14.2.0"
+  }
+}
